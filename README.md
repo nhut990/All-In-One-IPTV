@@ -10,7 +10,7 @@ Playlist được cập nhật tự động mỗi ngày vào lúc **01:00 AM (IC
 Bạn có thể copy liên kết này để add trực tiếp vào các ứng dụng xem IPTV (như Tivimate, OTT Navigator, Perfect Player, VLC...):
 
 ```
-https://raw.githubusercontent.com/khanh71/All-In-One-IPTV/main/http-iptv.m3u
+https://raw.githubusercontent.com/nhut990/All-In-One-IPTV/main/http-iptv.m3u
 ```
 
 ---
